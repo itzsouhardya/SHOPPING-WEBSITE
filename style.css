@@ -92,7 +92,7 @@ background:#563434
 .col-3 img {
     max-width: 100%;
     height: auto;
-  
+    object-fit: cover;
     border-radius: 10px;
 }
 
@@ -201,6 +201,7 @@ small{
 .brands{
 	margin: 100px auto;
 }
+	
 .col-5 img{
 	cursor: pointer;
 	filter: grayscale(100%);
